@@ -2,6 +2,8 @@
 
 ## AI Engineering Internship Assignment
 
+
+
 ### Overview
 
 The **Persona-Adaptive Customer Support Agent** is an AI-powered support system that automatically detects a customer's communication style, retrieves relevant information from a knowledge base using Retrieval-Augmented Generation (RAG), generates persona-specific responses, and escalates unresolved issues to a human support agent.
